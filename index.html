@@ -98,17 +98,15 @@
     font-size:13px;letter-spacing:.18em;text-transform:uppercase;
     color:#9fb2c9;margin:40px 0 6px;text-align:center;
   }
-  /* Static page title. The episode name below keeps the old h1 look via #epTitle. */
+  /* Crawlable page title. Sits under the picker so the selects stay where they were.
+     The episode name keeps the old h1 look via #epTitle. */
   .site-title{
     font-family:"Fraunces",serif;font-weight:600;
-    font-size:1.35em;line-height:1.25;
-    margin:26px auto 10px;max-width:18em;
+    font-size:1.25em;line-height:1.25;
+    margin:22px auto 0;max-width:20em;
     text-align:center;color:#fff;
   }
-  .site-intro{
-    color:#dde6ef;text-align:center;line-height:1.7;
-    max-width:34em;margin:0 auto 8px;
-  }
+  .site-title + .from-me{margin-top:10px;}
   #epTitle{
     font-family:"Fraunces",serif;font-weight:900;
     font-size:clamp(38px,9vw,56px);line-height:1.02;
@@ -308,8 +306,6 @@
 
   <header>
     <div class="banner" role="img" aria-label="A hand-lettered sign reading Believe">Believe</div>
-    <h1 class="site-title">Believe — unofficial Ted Lasso rewatch notes</h1>
-    <p class="site-intro">Short notes on the ideas under the jokes in Ted Lasso. Pick the episode you just watched; nothing past it is shown.</p>
 
     <div class="picker">
       <div class="picker-field">
@@ -322,6 +318,7 @@
       </div>
     </div>
 
+    <h1 class="site-title">Believe — unofficial Ted Lasso rewatch notes</h1>
     <p class="from-me" id="fromMom">Hi Mom — little notes on the deeper stuff hiding under the jokes. Read them after you watch each episode.</p>
   </header>
 
