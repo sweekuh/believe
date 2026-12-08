@@ -31,7 +31,7 @@ jobs:
       - name: Stage the static site (index + content only)
         run: |
           mkdir -p _site
-          cp index.html episodes.json _site/
+          cp index.html episodes.json robots.txt sitemap.xml _site/
           # Serve the files exactly as-is; skip Jekyll processing
           touch _site/.nojekyll
 

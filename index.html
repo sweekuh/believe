@@ -3,8 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Believe — a Ted Lasso companion</title>
-<meta name="description" content="Little notes on the deeper stuff hiding under the jokes in Ted Lasso.">
+<title>Believe — unofficial Ted Lasso rewatch notes</title>
+<meta name="description" content="Unofficial Ted Lasso rewatch notes: pick the episode you just finished. Spoiler-gated. Not affiliated with Apple TV+ or Warner Bros.">
+<link rel="canonical" href="https://sweekuh.github.io/believe/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Believe — unofficial Ted Lasso rewatch notes">
+<meta property="og:description" content="Unofficial Ted Lasso rewatch notes: pick the episode you just finished. Spoiler-gated. Not affiliated with Apple TV+ or Warner Bros.">
+<meta property="og:url" content="https://sweekuh.github.io/believe/">
+<meta property="og:site_name" content="Believe">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@500;600&display=swap" rel="stylesheet">
@@ -91,7 +98,18 @@
     font-size:13px;letter-spacing:.18em;text-transform:uppercase;
     color:#9fb2c9;margin:40px 0 6px;text-align:center;
   }
-  h1{
+  /* Static page title. The episode name below keeps the old h1 look via #epTitle. */
+  .site-title{
+    font-family:"Fraunces",serif;font-weight:600;
+    font-size:1.35em;line-height:1.25;
+    margin:26px auto 10px;max-width:18em;
+    text-align:center;color:#fff;
+  }
+  .site-intro{
+    color:#dde6ef;text-align:center;line-height:1.7;
+    max-width:34em;margin:0 auto 8px;
+  }
+  #epTitle{
     font-family:"Fraunces",serif;font-weight:900;
     font-size:clamp(38px,9vw,56px);line-height:1.02;
     margin:0 0 14px;text-align:center;color:#fff;
@@ -182,6 +200,10 @@
     margin-top:42px;text-align:center;color:#9fb2c9;
     font-size:15px;line-height:1.6;
   }
+  .disclaimer{
+    margin:42px 0 0;text-align:center;color:#9fb2c9;
+    font-size:15px;line-height:1.6;
+  }
   .footer .marker{font-family:"Permanent Marker",cursive;color:var(--paper);font-size:20px;}
 
   /* ---- Display options (text size + high contrast) ---- */
@@ -237,6 +259,7 @@
   body.hc .eyebrow,
   body.hc .gate p,
   body.hc .footer,
+  body.hc .disclaimer,
   body.hc .setting-label{color:#dae4f1;}
   body.hc .src{color:#4d4434;}
   body.hc .src a{color:#3c3017;}
@@ -285,6 +308,8 @@
 
   <header>
     <div class="banner" role="img" aria-label="A hand-lettered sign reading Believe">Believe</div>
+    <h1 class="site-title">Believe — unofficial Ted Lasso rewatch notes</h1>
+    <p class="site-intro">Short notes on the ideas under the jokes in Ted Lasso. Pick the episode you just watched; nothing past it is shown.</p>
 
     <div class="picker">
       <div class="picker-field">
@@ -302,7 +327,7 @@
 
   <main>
     <div class="eyebrow" id="eyebrow"></div>
-    <h1 id="epTitle"></h1>
+    <h2 id="epTitle"></h2>
     <p class="ep-intro" id="epIntro" hidden></p>
 
     <div class="loaderr" id="loadError">
@@ -322,6 +347,7 @@
     <section class="more-notes" id="moreNotes" aria-hidden="true"></section>
 
     <div class="footer" id="footer" hidden></div>
+    <p class="disclaimer">Unofficial fan project. Not affiliated with Apple, Apple TV+, or Warner Bros.</p>
   </main>
 
 </div>
